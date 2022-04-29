@@ -15,8 +15,8 @@ SELECT ST_GeomFromText('LINESTRING (100.0 92.5, 100.0 8.2, 26.0 8.2)')
 ```
 AQIAAAADAAAAAAAAAAAAWUAAAAAAACBXQAAAAAAAAFlAZmZmZmZmIEAAAAAAAAA6QGZmZmZmZiBA
 ```
-_Note The actual result is a binary bytestring that may contain non printable characters.  _
-_Dremio Base64 encodes the data in order to propely display it in the UI._
+_Note The actual result is a binary bytestring that may contain non printable characters.  
+Dremio Base64 encodes the data in order to propely display it in the UI._
 
 ### ST_AsText
 
