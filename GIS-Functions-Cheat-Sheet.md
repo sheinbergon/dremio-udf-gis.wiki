@@ -1,5 +1,23 @@
 ## I/O Functions
 
+### ST_GeomFromText
+
+**Description:** Deserialize WKT to geometry format
+**Input Argument #1:** Text (WKT)  
+**Output:** Geometry (WKB)  
+
+```sql
+SELECT ST_GeomFromText('LINESTRING (100.0 92.5, 100.0 8.2, 26.0 8.2)')
+```
+
+**Result (UI)**
+
+```
+AQIAAAADAAAAAAAAAAAAWUAAAAAAACBXQAAAAAAAAFlAZmZmZmZmIEAAAAAAAAA6QGZmZmZmZiBA
+```
+Note The actual result is a binary bytestring that may contain non printable characters.  
+Dremio Base64 encodes the data in order to propely display it in the UI
+
 ### ST_AsText
 
 **Description:** Serialize geometry data to WKT format  
