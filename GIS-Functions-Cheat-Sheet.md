@@ -7,7 +7,9 @@
 **Output:** Geometry (WKB)  
 
 ```sql
-SELECT ST_GeomFromText('LINESTRING (100.0 92.5, 100.0 8.2, 26.0 8.2)')
+SELECT ST_GeomFromText(
+  'LINESTRING (100.0 92.5, 100.0 8.2, 26.0 8.2)'
+)
 ```
 
 **Result (UI)**
@@ -26,7 +28,11 @@ Dremio Base64 encodes the data in order to propely display it in the UI._
 **Output:** Text (WKT)  
 
 ```sql
-SELECT ST_AsText(ST_GeomFromText('POINT (121.0 22.5)'))
+SELECT ST_AsText(
+  ST_GeomFromText(
+    'POINT (121.0 22.5)'
+  )
+)
 ```
 
 **Result**
@@ -42,7 +48,11 @@ POINT (121.0 22.5)
 **Output:** Text (GeoJson)  
 
 ```sql
-SELECT ST_AsGeoJson(ST_GeomFromText('LINESTRING (121.0 22.5, 90.0 -10.2)'))
+SELECT ST_AsGeoJson(
+  ST_GeomFromText(
+    'LINESTRING (121.0 22.5, 90.0 -10.2)'
+  )
+)
 ```
 
 **Result**
@@ -58,7 +68,11 @@ SELECT ST_AsGeoJson(ST_GeomFromText('LINESTRING (121.0 22.5, 90.0 -10.2)'))
 **Output:** Text (Json)  
 
 ```sql
-SELECT ST_AsJson(ST_GeomFromText('LINESTRING (121.0 22.5, 90.0 -10.2)'))
+SELECT ST_AsJson(
+  ST_GeomFromText(
+    'LINESTRING (121.0 22.5, 90.0 -10.2)'
+  )
+)
 ```
 
 **Result**
@@ -73,10 +87,14 @@ SELECT ST_AsJson(ST_GeomFromText('LINESTRING (121.0 22.5, 90.0 -10.2)'))
 
 **Description:** Extract the X coordinate value for the given Point Geometry
 **Input Argument #1:** Point Geometry (WKB)  
-**Output:** Double (Coordinate X value)
+**Output:** Double (X Coordinate value)
 
 ```sql
-SELECT ST_X('POINT (100.0 92.5)')
+SELECT ST_X(
+  ST_GeomFromText(
+    'POINT (100.0 92.5)'
+  )
+)
 ```
 **Result**
 
@@ -91,10 +109,14 @@ Failing to follow this guideline will result in a not-well defined output_
 
 **Description:** Extract the Y coordinate value for the given Point Geometry
 **Input Argument #1:** Point Geometry (WKB)  
-**Output:** Double (Coordinate Y value)
+**Output:** Double (Y Coordinate value)
 
 ```sql
-SELECT ST_Y('POINT (100.0 92.5)')
+SELECT ST_Y(
+  ST_GeomFromText(
+    'POINT (100.0 92.5)'
+  )
+)
 ```
 **Result**
 
@@ -104,3 +126,41 @@ SELECT ST_Y('POINT (100.0 92.5)')
 _**Note:**    
 Using other geometry types as input is not supported.  
 Failing to follow this guideline will result in a not-well defined output_
+
+### ST_XMax
+
+**Description:** Extract the X maxima of a Geometry
+**Input Argument #1:** Geometry (WKB)  
+**Output:** X maxima
+
+```sql
+SELECT ST_XMax(
+  ST_GeomFromText(
+    'POLYGON((0.5 0.5,5 0,5 5,0 5,0.5 0.5), (1.5 1,4 3,4 1,1.5 1))'
+  )
+)
+```
+**Result**
+
+```json
+5.0
+```
+
+### ST_XMin
+
+**Description:** Extract the X minima of a Geometry
+**Input Argument #1:** Geometry (WKB)  
+**Output:** X minima
+
+```sql
+SELECT ST_XMin(
+  ST_GeomFromText(
+    'POLYGON((0.5 0.5,5 0,5 5,0 5,0.5 0.5), (1.5 1,4 3,4 1,1.5 1))'
+  )
+)
+```
+**Result**
+
+```json
+0.0
+```
