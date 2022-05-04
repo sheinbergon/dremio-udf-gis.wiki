@@ -164,3 +164,41 @@ SELECT ST_XMin(
 ```json
 0.0
 ```
+
+### ST_YMax
+
+**Description:** Extract the Y maxima of a Geometry  
+**Input Argument #1:** Geometry (WKB)  
+**Output:** Y maxima
+
+```sql
+SELECT ST_YMax(
+  ST_GeomFromText(
+    'LINESTRING(1.5 2.45,3.21 4)'
+  )
+)
+```
+**Result**
+
+```json
+4.0
+```
+
+### ST_YMin
+
+**Description:** Extract the Y minima of a Geometry  
+**Input Argument #1:** Geometry (WKB)  
+**Output:** Y minima
+
+```sql
+SELECT ST_YMin(
+  ST_GeomFromText(
+    'LINESTRING(1.5 2.45,3.21 4)'
+  )
+)
+```
+**Result**
+
+```json
+2.45
+```
