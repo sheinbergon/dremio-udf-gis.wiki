@@ -107,7 +107,7 @@ Failing to follow this guideline will result in a not-well defined output_
 
 ### ST_Y
 
-**Description:** Extract the Y coordinate value for the given Point Geometry
+**Description:** Extract the Y coordinate value for the given Point Geometry  
 **Input Argument #1:** Point Geometry (WKB)  
 **Output:** Double (Y Coordinate value)
 
@@ -129,7 +129,7 @@ Failing to follow this guideline will result in a not-well defined output_
 
 ### ST_XMax
 
-**Description:** Extract the X maxima of a Geometry
+**Description:** Extract the X maxima of a Geometry  
 **Input Argument #1:** Geometry (WKB)  
 **Output:** X maxima
 
@@ -148,7 +148,7 @@ SELECT ST_XMax(
 
 ### ST_XMin
 
-**Description:** Extract the X minima of a Geometry
+**Description:** Extract the X minima of a Geometry  
 **Input Argument #1:** Geometry (WKB)  
 **Output:** X minima
 
