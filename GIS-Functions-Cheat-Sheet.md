@@ -1,4 +1,6 @@
-## SQL/MM 3 Compliant Functions
+# SQL/MM 3 Compliant Functions
+
+## I/O Functions
 
 ### ST_GeomFromText
 
@@ -70,6 +72,8 @@ SELECT ST_AsText(
 POINT (121.0 22.5)
 ```
 
+## Bivariate Operation Functions
+
 ### ST_Equals
 
 **Description:** returns `true` if the two input geometries are "spatially equal", otherwise `false` 
@@ -94,6 +98,8 @@ true
 ```
 _**Note:**    
 Using thise inside the `WHERE` clause of the query will probably make more sense_
+
+## Introspection Functions
 
 ### ST_X
 
