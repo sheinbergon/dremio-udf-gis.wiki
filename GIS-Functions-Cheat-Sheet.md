@@ -121,6 +121,31 @@ SELECT ST_AsGeoJson(
 {"type":"LineString","coordinates":[[121,22.5],[90,-10.2]],"crs":{"type":"name","properties":{"name":"EPSG:4326"}}}
 ```
 
+## Binary Operation Functions
+
+### ST_Equals
+
+**Description:** returns `true` if the two input geometries are "spatially equal", otherwise `false` 
+**Input Argument #1:** Geometry (WKB)  
+**Input Argument #2:** Geometry (WKB)  
+**Output:** Boolean (Geometric equality)
+
+```sql
+SELECT ST_Equals(
+  ST_GeomFromText(
+    'LINESTRING(0 0, 10 10)'
+  ),
+  FROM_HEX(
+    '0102000000020000000000000000000000000000000000000000000000000024400000000000002440'
+  )
+)
+```
+**Result**
+
+```json
+true
+```
+
 ## Introspection Functions
 
 ### ST_X
