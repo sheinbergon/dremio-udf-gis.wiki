@@ -95,8 +95,6 @@ true
 _**Note:**    
 Using thise inside the `WHERE` clause of the query will probably make more sense_
 
-## Introspection Functions
-
 ### ST_X
 
 **Description:** Extract the X coordinate value for the given Point Geometry
@@ -140,6 +138,8 @@ SELECT ST_Y(
 _**Note:**    
 Using other geometry types as input is not supported.  
 Failing to follow this guideline will result in a not-well defined output_
+
+## Box Functions
 
 ### ST_XMax
 
@@ -249,7 +249,6 @@ SELECT FROM_HEX(<geom_column_name>) AS geometry_wkt
 FROM "<postgis_data_source>"."<schema>"."<table>" 
 WHERE ...
 ```
-
 
 ### ST_AsGeoJson
 
