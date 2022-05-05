@@ -92,8 +92,38 @@ SELECT ST_Equals(
 ```json
 true
 ```
-_**Note:**    
-Using thise inside the `WHERE` clause of the query will probably make more sense_
+_**Note**    
+Using this inside the `WHERE` clause of the query will probably make more sense_
+
+
+### ST_Within
+
+**Description:** returns `true` if the the first input geometry is "spatially within" the second one, otherwise `false`  
+**Input Argument #1:** Geometry (WKB)  
+**Input Argument #2:** Geometry (WKB)  
+**Output:** Boolean ( is Geometry #1 is "spatially within" Geometry #2 )  
+
+```sql
+SELECT ST_Within(
+  ST_GeomFromText(
+    'Point(0 0)'
+  ),
+  ST_GeomFromText(
+    'LINESTRING(0 0, 10 10)'
+  )
+)
+```
+**Result**
+
+```json
+false
+```
+_**Note #1**    
+"Spatially within" means both geometries have the same SRID. Also note that a geometry's boundary is not considered "within" it;   
+Thus, `Point(0 0)` is **NOT** within `LINESTRING(0 0, 10 10)`_  
+_**Note #2**    
+Using this inside the `WHERE` clause of the query will probably make more sense_
+
 
 ### ST_X
 
