@@ -1,26 +1,5 @@
 ## I/O Functions
 
-### ST_GeomFromText
-
-**Description:** Deserialize WKT to geometry format
-**Input Argument #1:** Text (WKT)  
-**Output:** Geometry (WKB)  
-
-```sql
-SELECT ST_GeomFromText(
-  'LINESTRING (100.0 92.5, 100.0 8.2, 26.0 8.2)'
-)
-```
-
-**Result (UI)**
-
-```
-AQIAAAADAAAAAAAAAAAAWUAAAAAAACBXQAAAAAAAAFlAZmZmZmZmIEAAAAAAAAA6QGZmZmZmZiBA
-```
-_**Note:**  
-The actual result is a binary bytestring that may contain non printable characters.  
-Dremio Base64 encodes the data in order to propely display it in the UI._
-
 ### FROM_HEX
 
 **Description:** Decode WKB/EWKB HEX Strings (such as those returned when querying geometry columns from PostGIS) to geometry format  
@@ -51,6 +30,29 @@ SELECT FROM_HEX(<geom_column_name>) AS geometry_wkt
 FROM "<postgis_data_source>"."<schema>"."<table>" 
 WHERE ...
 ```
+
+
+### ST_GeomFromText
+
+**Description:** Deserialize WKT to geometry format
+**Input Argument #1:** Text (WKT)  
+**Output:** Geometry (WKB)  
+
+```sql
+SELECT ST_GeomFromText(
+  'LINESTRING (100.0 92.5, 100.0 8.2, 26.0 8.2)'
+)
+```
+
+**Result (UI)**
+
+```
+AQIAAAADAAAAAAAAAAAAWUAAAAAAACBXQAAAAAAAAFlAZmZmZmZmIEAAAAAAAAA6QGZmZmZmZiBA
+```
+_**Note:**  
+The actual result is a binary bytestring that may contain non printable characters.  
+Dremio Base64 encodes the data in order to propely display it in the UI._
+
 
 ### ST_AsText
 
