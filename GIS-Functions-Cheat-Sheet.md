@@ -18,7 +18,7 @@ SELECT ST_GeomFromText(
 ```
 AQIAAAADAAAAAAAAAAAAWUAAAAAAACBXQAAAAAAAAFlAZmZmZmZmIEAAAAAAAAA6QGZmZmZmZiBA
 ```
-_**Note:**  
+_**Note**  
 The actual result is a binary bytestring that may contain non printable characters.  
 Dremio Base64 encodes the data in order to properly display it in the UI._
 
@@ -45,7 +45,7 @@ SELECT ST_AsGeoJson(
 {"type":"LineString","coordinates":[[100,92.5],[100,8.2],[26,8.2]],"crs":{"type":"name","properties":{"name":"EPSG:3857"}}}
 ```
 
-_**Note:**  
+_**Note**  
 There no need to use this function unless you're setting SRID, as the GIS functions already de/serialize data as EWKB.  
 Only FROM_HEX is mandatory when the input is a HEX encoded WKB. Calling without SRID, will simply output the binary data  
 for the enclosing functions_ 
@@ -119,7 +119,8 @@ SELECT ST_Within(
 false
 ```
 _**Note #1**    
-"Spatially within" means both geometries have the same SRID. Also note that a geometry's boundary is not considered "within" it;   
+"Spatially within" means both geometries have the same SRID.  
+Also note that a geometry's boundary is not considered "within" it;  
 Thus, `Point(0 0)` is **NOT** within `LINESTRING(0 0, 10 10)`_  
 _**Note #2**    
 Using this inside the `WHERE` clause of the query will probably make more sense_
@@ -143,7 +144,7 @@ SELECT ST_X(
 ```json
 100.0
 ```
-_**Note:**    
+_**Note**    
 Using other geometry types as input is not supported.  
 Failing to follow this guideline will result in a not-well defined output_
 
@@ -165,7 +166,7 @@ SELECT ST_Y(
 ```json
 92.5
 ```
-_**Note:**    
+_**Note**    
 Using other geometry types as input is not supported.  
 Failing to follow this guideline will result in a not-well defined output_
 
