@@ -1,4 +1,4 @@
-## SQL-MM Compliant Functions
+## SQL-MM Spatial Compliant Functions
 
 ### ST_GeomFromText
 
