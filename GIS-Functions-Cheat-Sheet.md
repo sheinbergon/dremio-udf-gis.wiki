@@ -31,11 +31,11 @@ FROM "<postgis_data_source>"."<schema>"."<table>"
 WHERE ...
 ```
 
-
 ### ST_GeomFromText
 
 **Description:** Deserialize WKT to geometry format
 **Input Argument #1:** Text (WKT)  
+**Input Argument #2 (Optional):** Int (SRID)  
 **Output:** Geometry (WKB)  
 
 ```sql
@@ -44,15 +44,42 @@ SELECT ST_GeomFromText(
 )
 ```
 
-**Result (UI)**
+**Result**
 
 ```
 AQIAAAADAAAAAAAAAAAAWUAAAAAAACBXQAAAAAAAAFlAZmZmZmZmIEAAAAAAAAA6QGZmZmZmZiBA
 ```
 _**Note:**  
 The actual result is a binary bytestring that may contain non printable characters.  
-Dremio Base64 encodes the data in order to propely display it in the UI._
+Dremio Base64 encodes the data in order to properly display it in the UI._
 
+### ST_GeomFromWKB
+
+**Description:** Deserialize WKB to geometry format
+**Input Argument #1:** Binary (WKB)  
+**Input Argument #2 (Optional):** Int (SRID)  
+**Output:** Geometry (WKB)  
+
+```sql
+SELECT ST_AsGeoJson(
+  ST_GeomFromWKB(
+    FROM_HEX(
+      '01020000000300000000000000000059400000000000205740000000000000594066666666666620400000000000003A406666666666662040'
+    ),
+    3857
+  )
+)
+```
+
+**Result**
+```json  
+{"type":"LineString","coordinates":[[100,92.5],[100,8.2],[26,8.2]],"crs":{"type":"name","properties":{"name":"EPSG:3857"}}}
+```
+
+_**Note:**  
+There no need to use this function unless you're setting SRID, as the GIS functions already de/serialize data as EWKB.  
+Only FROM_HEX is mandatory when the input is a HEX encoded WKB. Calling without SRID, will simply output the binary data  
+for the enclosing functions_ 
 
 ### ST_AsText
 
