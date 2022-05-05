@@ -129,7 +129,7 @@ Using this inside the `WHERE` clause of the query will probably make more sense_
 
 ### ST_X
 
-**Description:** Extract the X coordinate value for the given Point Geometry
+**Description:** Extract the X coordinate value for the given Point Geometry  
 **Input Argument #1:** Point Geometry (WKB)  
 **Output:** Double (X Coordinate value)
 
