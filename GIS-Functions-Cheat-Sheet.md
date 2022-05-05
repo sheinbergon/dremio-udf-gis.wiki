@@ -119,9 +119,10 @@ SELECT ST_Within(
 false
 ```
 _**Note #1**    
-"Spatially within" means both geometries have the same SRID.  
-Also note that a geometry's boundary is not considered "within" it;  
-Thus, `Point(0 0)` is **NOT** within `LINESTRING(0 0, 10 10)`_  
+For "Spatially within" to be true, both geometries have the same SRID.  
+Also note that a geometry's boundary is not considered "within" it.  
+Thus, `Point(0 0)` is **NOT** within `LINESTRING(0 0, 10 10)`_   
+
 _**Note #2**    
 Using this inside the `WHERE` clause of the query will probably make more sense_
 
@@ -271,8 +272,10 @@ POINT (12.4533865 41.9032822)
 
 _**Note #1:**  
 This is a Dremio built in function._  
+
 _**Note #2:**  
-PostGIS<->Dremio bindings map the PostGIS geometry type as a string, this it serialized as as a HEX encoded bytestring._       
+PostGIS<->Dremio bindings map the PostGIS geometry type as a string, this it serialized as as a HEX encoded bytestring._  
+       
 _**Note #3:**  
 A more concrete usage example (when querying from PostGIS, for example), would be:_  
 ```sql
