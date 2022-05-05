@@ -2,9 +2,9 @@
 
 ### ST_GeomFromText
 
-**Description:** Deserialize WKT to geometry format
-**Input Argument #1:** Text (WKT)  
-**Input Argument #2 (Optional):** Int (SRID)  
+**Description:** Deserialize WKT to geometry format 
+**Input Argument #1:** Text (WKT) 
+**Input Argument #2 (Optional):** Int (SRID) 
 **Output:** Geometry (WKB)  
 
 ```sql
