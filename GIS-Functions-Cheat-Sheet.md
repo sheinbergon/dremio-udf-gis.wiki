@@ -24,7 +24,7 @@ Dremio Base64 encodes the data in order to properly display it in the UI._
 
 ### ST_GeomFromWKB
 
-**Description:** Deserialize WKB to geometry format
+**Description:** Deserialize WKB to geometry format  
 **Input Argument #1:** Binary (WKB)  
 **Input Argument #2 (Optional):** Int (SRID)  
 **Output:** Geometry (WKB)  
