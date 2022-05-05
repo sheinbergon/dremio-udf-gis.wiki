@@ -145,6 +145,8 @@ SELECT ST_Equals(
 ```json
 true
 ```
+_**Note:**    
+Using thise inside the `WHERE` clause of the query will probably make more sense_
 
 ## Introspection Functions
 
