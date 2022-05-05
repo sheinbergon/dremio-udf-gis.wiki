@@ -1,35 +1,4 @@
-## I/O Functions
-
-### FROM_HEX
-
-**Description:** Decode WKB/EWKB HEX Strings (such as those returned when querying geometry columns from PostGIS) to geometry format  
-**Input Argument #1:** Hex encoded WKB/EWKB (WKB)  
-**Output:** Geometry (WKB)  
-
-```sql
-SELECT ST_AsText(
-  FROM_HEX(
-    '0101000020E610000054E57B4622E828408B074AC09EF34440'
-  )
-)
-```
-**Result**
-
-```geom
-POINT (12.4533865 41.9032822)
-```
-
-_**Note #1:**  
-This is a Dremio built in function._  
-_**Note #2:**  
-PostGIS<->Dremio bindings map the PostGIS geometry type as a string, this it serialized as as a HEX encoded bytestring._       
-_**Note #3:**  
-A more concrete usage example (when querying from PostGIS, for example), would be:_  
-```sql
-SELECT FROM_HEX(<geom_column_name>) AS geometry_wkt 
-FROM "<postgis_data_source>"."<schema>"."<table>" 
-WHERE ...
-```
+## SQL-MM Compliant Functions
 
 ### ST_GeomFromText
 
@@ -100,28 +69,6 @@ SELECT ST_AsText(
 ```geom
 POINT (121.0 22.5)
 ```
-
-### ST_AsGeoJson
-
-**Description:** Serialize geometry data to GeoJson format  
-**Input Argument #1:** Geometry (WKB)  
-**Output:** Text (GeoJson)  
-
-```sql
-SELECT ST_AsGeoJson(
-  ST_GeomFromText(
-    'LINESTRING (121.0 22.5, 90.0 -10.2)'
-  )
-)
-```
-
-**Result**
-
-```json
-{"type":"LineString","coordinates":[[121,22.5],[90,-10.2]],"crs":{"type":"name","properties":{"name":"EPSG:4326"}}}
-```
-
-## Binary Operation Functions
 
 ### ST_Equals
 
@@ -268,4 +215,58 @@ SELECT ST_YMin(
 
 ```json
 2.45
+```
+
+## Support Functions
+
+### FROM_HEX
+
+**Description:** Decode WKB/EWKB HEX Strings (such as those returned when querying geometry columns from PostGIS) to geometry format  
+**Input Argument #1:** Hex encoded WKB/EWKB (WKB)  
+**Output:** Geometry (WKB)  
+
+```sql
+SELECT ST_AsText(
+  FROM_HEX(
+    '0101000020E610000054E57B4622E828408B074AC09EF34440'
+  )
+)
+```
+**Result**
+
+```geom
+POINT (12.4533865 41.9032822)
+```
+
+_**Note #1:**  
+This is a Dremio built in function._  
+_**Note #2:**  
+PostGIS<->Dremio bindings map the PostGIS geometry type as a string, this it serialized as as a HEX encoded bytestring._       
+_**Note #3:**  
+A more concrete usage example (when querying from PostGIS, for example), would be:_  
+```sql
+SELECT FROM_HEX(<geom_column_name>) AS geometry_wkt 
+FROM "<postgis_data_source>"."<schema>"."<table>" 
+WHERE ...
+```
+
+
+### ST_AsGeoJson
+
+**Description:** Serialize geometry data to GeoJson format  
+**Input Argument #1:** Geometry (WKB)  
+**Output:** Text (GeoJson)  
+
+```sql
+SELECT ST_AsGeoJson(
+  ST_GeomFromText(
+    'LINESTRING (121.0 22.5, 90.0 -10.2)'
+  )
+)
+```
+
+**Result**
+
+```json
+{"type":"LineString","coordinates":[[121,22.5],[90,-10.2]],"crs":{"type":"name","properties":{"name":"EPSG:4326"}}}
 ```
