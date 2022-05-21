@@ -215,6 +215,8 @@ true
 ```
 
 
+## Geometry Accessors
+
 ### ST_X
 
 **Description:** Extract the X coordinate value for the given Point Geometry  
@@ -259,7 +261,7 @@ _**Note**
 Using other geometry types as input is not supported.  
 Failing to follow this guideline will result in a not-well defined output_
 
-## Box Functions
+## Bounding Box Functions
 
 ### ST_XMax
 
