@@ -50,6 +50,39 @@ There no need to use this function unless you're setting SRID, as the GIS functi
 Only FROM_HEX is mandatory when the input is a HEX encoded WKB. Calling without SRID,  
 will simply output the binary data for the enclosing functions_  
 
+### FROM_HEX
+
+**Description:** Decode WKB/EWKB HEX Strings (such as those returned when querying geometry columns from PostGIS) to geometry format  
+**Input Argument #1:** Hex encoded WKB/EWKB (WKB)  
+**Output:** Geometry (WKB)  
+
+```sql
+SELECT ST_AsText(
+  FROM_HEX(
+    '0101000020E610000054E57B4622E828408B074AC09EF34440'
+  )
+)
+```
+**Result**
+
+```geom
+POINT (12.4533865 41.9032822)
+```
+
+_**Note #1:**  
+This is a Dremio built in function._  
+
+_**Note #2:**  
+PostGIS<->Dremio bindings map the PostGIS geometry type as a string, this it serialized as as a HEX encoded bytestring._  
+       
+_**Note #3:**  
+A more concrete usage example (when querying from PostGIS, for example), would be:_  
+```sql
+SELECT FROM_HEX(<geom_column_name>) AS geometry_wkt 
+FROM "<postgis_data_source>"."<schema>"."<table>" 
+WHERE ...
+```
+
 ## Geometry Output
 
 ### ST_AsText
@@ -272,39 +305,6 @@ SELECT ST_YMin(
 ```
 
 ## Support Functions
-
-### FROM_HEX
-
-**Description:** Decode WKB/EWKB HEX Strings (such as those returned when querying geometry columns from PostGIS) to geometry format  
-**Input Argument #1:** Hex encoded WKB/EWKB (WKB)  
-**Output:** Geometry (WKB)  
-
-```sql
-SELECT ST_AsText(
-  FROM_HEX(
-    '0101000020E610000054E57B4622E828408B074AC09EF34440'
-  )
-)
-```
-**Result**
-
-```geom
-POINT (12.4533865 41.9032822)
-```
-
-_**Note #1:**  
-This is a Dremio built in function._  
-
-_**Note #2:**  
-PostGIS<->Dremio bindings map the PostGIS geometry type as a string, this it serialized as as a HEX encoded bytestring._  
-       
-_**Note #3:**  
-A more concrete usage example (when querying from PostGIS, for example), would be:_  
-```sql
-SELECT FROM_HEX(<geom_column_name>) AS geometry_wkt 
-FROM "<postgis_data_source>"."<schema>"."<table>" 
-WHERE ...
-```
 
 ### ST_Overlaps
 
