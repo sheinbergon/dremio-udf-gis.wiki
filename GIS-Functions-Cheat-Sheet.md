@@ -125,6 +125,9 @@ SELECT ST_AsGeoJson(
 {"type":"LineString","coordinates":[[121,22.5],[90,-10.2]],"crs":{"type":"name","properties":{"name":"EPSG:4326"}}}
 ```
 
+## Spatial Relationships
+
+
 ### ST_Equals
 
 **Description:** returns `true` if the two input geometries are "spatially equal", otherwise `false` 
@@ -180,6 +183,36 @@ Thus, `Point(0 0)` is **NOT** within `LINESTRING(0 0, 10 10)`_
 
 _**Note #2**    
 Using this inside the `WHERE` clause of the query will probably make more sense_
+
+### ST_Overlaps
+
+**Description:** returns `true` if two geometries intersect, have the same dimension, and are not completely contained by each other.  
+**Input Argument #1:** Geometry (WKB)  
+**Input Argument #2:** Geometry (WKB)  
+**Output:** Boolean ( is Geometry #1 "spatially overlaps" with Geometry #2 ) 
+
+```sql
+SELECT ST_Overlaps(a,b)
+FROM (
+    SELECT 
+        ST_Buffer(
+            ST_GeomFromText(
+                'POINT(1 0.5)'
+            ), 3
+        ) AS a,
+        ST_Buffer(
+            ST_GeomFromText(
+                'LINESTRING(1 0, 1 1, 3 5)'
+            ),0.5
+        ) AS b
+)
+```
+
+**Result**
+
+```json
+true
+```
 
 
 ### ST_X
@@ -302,36 +335,4 @@ SELECT ST_YMin(
 
 ```json
 2.45
-```
-
-## Support Functions
-
-### ST_Overlaps
-
-**Description:** returns `true` if two geometries intersect, have the same dimension, and are not completely contained by each other.  
-**Input Argument #1:** Geometry (WKB)  
-**Input Argument #2:** Geometry (WKB)  
-**Output:** Boolean ( is Geometry #1 "spatially overlaps" with Geometry #2 ) 
-
-```sql
-SELECT ST_Overlaps(a,b)
-FROM (
-    SELECT 
-        ST_Buffer(
-            ST_GeomFromText(
-                'POINT(1 0.5)'
-            ), 3
-        ) AS a,
-        ST_Buffer(
-            ST_GeomFromText(
-                'LINESTRING(1 0, 1 1, 3 5)'
-            ),0.5
-        ) AS b
-)
-```
-
-**Result**
-
-```json
-true
 ```
