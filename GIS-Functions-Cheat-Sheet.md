@@ -1,4 +1,4 @@
-## SQL/MM 3 Compliant Functions
+## Geometry Input
 
 ### ST_GeomFromText
 
@@ -49,6 +49,8 @@ _**Note**
 There no need to use this function unless you're setting SRID, as the GIS functions already de/serialize data as EWKB.  
 Only FROM_HEX is mandatory when the input is a HEX encoded WKB. Calling without SRID,  
 will simply output the binary data for the enclosing functions_  
+
+## Geometry Output
 
 ### ST_AsText
 
