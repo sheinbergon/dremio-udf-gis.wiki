@@ -306,7 +306,7 @@ SELECT ST_AsGeoJson(
 
 ### ST_Overlaps
 
-**Description:** returns `true` if two geometries intersect and have the same dimension, but are not completely contained by each other.  
+**Description:** returns `true` if two geometries intersect, have the same dimension, and are not completely contained by each other.  
 **Input Argument #1:** Geometry (WKB)  
 **Input Argument #2:** Geometry (WKB)  
 **Output:** Boolean ( is Geometry #1 "spatially overlaps" with Geometry #2 ) 
