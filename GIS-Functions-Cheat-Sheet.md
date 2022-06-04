@@ -271,6 +271,15 @@ FROM (
 true
 ```
 
+## Spatial Reference System Functions
+
+## ST_Transform
+
+## Measurement Functions
+
+### ST_Area
+
+### ST_Length
 
 ## Geometry Accessors
 
