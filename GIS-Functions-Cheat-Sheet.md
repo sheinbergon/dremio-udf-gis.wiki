@@ -215,6 +215,32 @@ Thus, `Point(0 0)` is **NOT** within `LINESTRING(0 0, 10 10)`_
 _**Note #2**    
 Using this inside the `WHERE` clause of the query will probably make more sense_
 
+### ST_Touches
+
+**Description:** returns `true` if the the first input geometry is intersects with the second one but their interior _**DO NOT**_. Otherwise , it returns `false`  
+**Input Argument #1:** Geometry (WKB)  
+**Input Argument #2:** Geometry (WKB)  
+**Output:** Boolean ( is Geometry #1 "touches" Geometry #2 )  
+
+```sql
+SELECT ST_Touches(
+    ST_GeomFromText(
+       'LINESTRING(0 0, 1 1, 0 2)'
+    ), 
+    ST_GeomFromText(
+       'POINT(0 2)'
+    )
+);
+
+```
+**Result**
+
+```json
+true
+```
+_**Note**    
+For Point/Point inputs, the relationship is always FALSE, as points do not have a boundary_   
+
 ### ST_Overlaps
 
 **Description:** returns `true` if two geometries intersect, have the same dimension, and are not completely contained by each other.  
