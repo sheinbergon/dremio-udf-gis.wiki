@@ -1,9 +1,3 @@
-## Measurement Functions
-
-### ST_Area
-
-### ST_Length
-
 ## Geometry Accessors
 
 ### ST_X
