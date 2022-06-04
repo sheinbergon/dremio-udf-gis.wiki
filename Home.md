@@ -6,7 +6,7 @@ In the sidebar, you can find different functions organized under sections/topics
 _**Note**_:  
 
 Not all of the supported functions are currently documented.  
-Feel free to look at the source code for the complete implementation spec  
+If you don't find your desired GIS function(s), it's best to also look inside the source code.  
 (`main` branch will always hold the fullest,most recent functionality) 
 
 **_Contributions/corrections are welcomed!_**
