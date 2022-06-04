@@ -1,7 +1,7 @@
 # Dremio UDF GIS Extensions
 
 Here you can find the ongoing effort to document this library's supported GIS functionality.  
-On the sidebar you can find different functions organized under sections/topics, similar to those found in PostGIS' [reference](https://postgis.net/docs/reference.html) documentation.  
+In the sidebar, you can find different functions organized under sections/topics, similar to those found in PostGIS' [reference](https://postgis.net/docs/reference.html) documentation.  
 
 _**Note**_:  
 Not all of the supported functions are currently documented.  
