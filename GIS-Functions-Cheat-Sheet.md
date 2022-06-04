@@ -230,7 +230,7 @@ SELECT ST_Touches(
     ST_GeomFromText(
        'POINT(0 2)'
     )
-);
+)
 
 ```
 **Result**
