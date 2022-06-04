@@ -9,4 +9,4 @@ Not all of the supported functions are currently documented.
 Feel free to look at the source code for the complete implementation spec  
 (`main` branch will always hold the fullest,most recent functionality) 
 
-_Contributions/corrections are welcomed!_
+**_Contributions/corrections are welcomed!_**
