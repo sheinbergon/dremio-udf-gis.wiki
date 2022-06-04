@@ -7,6 +7,7 @@ _**Note**_:
 
 Not all of the supported functions are currently documented.  
 If you don't find your desired GIS function(s), it's best to also look inside the source code.  
-(`main` branch will always hold the fullest,most recent functionality) 
+
+(the `main` branch will always hold the fullest, most recent functionality) 
 
 **_Contributions/corrections are welcomed!_**
