@@ -1,1 +1,2 @@
-Welcome to the dremio-udf-gis wiki!
+Here you can find and ongoing effort to document this library's GIS functionality
+ 
