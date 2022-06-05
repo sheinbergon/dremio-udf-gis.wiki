@@ -1,6 +1,6 @@
 ## ST_Area
 
-**Description:** returns `true` if the the first input geometry is "spatially within" the second one, otherwise `false`  
+**Description:** Returns the 2D Cartesian (planar) area of a polygonal geometry. The units of length is determined by the geometry's CRS.   
 **Input Argument #1:** Geometry (WKB)  
 **Output:** Double ( The calculated area )  
 
@@ -22,13 +22,15 @@ FROM (
 |928.625        | 86.27243059503235 |
 
 _**Note #1**    
-For "Spatially within" to be true, both geometries have the same SRID.  
-Also note that a geometry's boundary is not considered "within" it.  
-Thus, `Point(0 0)` is **NOT** within `LINESTRING(0 0, 10 10)`_   
+Unlike PostGIS, there's no `geography` type support.  
+You cannot cast to a geography to calculate the area based on spheroid distance and curvature.  
+Thus, you are required to use `ST_Transform` with your CRS of choice in order to achieve "sensical" results._
 
 _**Note #2**    
-Using this inside the `WHERE` clause of the query will probably make more sense_
-
+Considering the previous comment, achieving accurate when measuring large distances (across the globe), might prove challenging. Choose your CRS carefully!_
+    
+_**Note #3**    
+For non polygonal geometries, `0.0` is returned._
 
 ## ST_Length
 
@@ -55,7 +57,7 @@ SELECT ST_Length(
 
 _**Note #1**    
 Unlike PostGIS, there's no `geography` type support.  
-You cannot cast to a geography to calculate the distance based on distance and curvature.  
+You cannot cast to a geography to calculate the length based on spheroid distance and curvature.  
 Thus, you are required to use `ST_Transform` with your CRS of choice in order to achieve "sensical" results._
 
 _**Note #2**    
