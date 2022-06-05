@@ -5,13 +5,14 @@
 **Output:** Double ( The calculated area )  
 
 ```sql
-SELECT ST_Within(
-  ST_GeomFromText(
-    'Point(0 0)'
-  ),
-  ST_GeomFromText(
-    'LINESTRING(0 0, 10 10)'
-  )
+SELECT
+ ST_Area(geom) AS sqft,
+ ST_Area(ST_Transform(geom,26986)) AS sqm 
+FROM (
+    SELECT ST_GeomFromText(
+        'POLYGON((743238 2967416,743238 2967450,743265 2967450,743265.625 2967416,743238 2967416))',
+        2249
+    ) AS geom
 )
 ```
 **Result**
@@ -27,10 +28,6 @@ Thus, `Point(0 0)` is **NOT** within `LINESTRING(0 0, 10 10)`_
 _**Note #2**    
 Using this inside the `WHERE` clause of the query will probably make more sense_
 
-
-
-```sql
-```
 
 ## ST_Length
 
