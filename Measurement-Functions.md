@@ -6,8 +6,8 @@
 
 ```sql
 SELECT
- ST_Area(geom) AS sqft,
- ST_Area(ST_Transform(geom,26986)) AS sqm 
+ ST_Area(geom) AS square_foot,
+ ST_Area(ST_Transform(geom,26986)) AS square_meters 
 FROM (
     SELECT ST_GeomFromText(
         'POLYGON((743238 2967416,743238 2967450,743265 2967450,743265.625 2967416,743238 2967416))',
@@ -17,11 +17,10 @@ FROM (
 ```
 **Result**
 
-```txt
-|sqft    |sqm               |
-|--------|------------------|
-|928.625 | 86.27243059503235|
-```
+|square_foot    |square_meters      |
+|---------------|-------------------|
+|928.625        | 86.27243059503235 |
+
 _**Note #1**    
 For "Spatially within" to be true, both geometries have the same SRID.  
 Also note that a geometry's boundary is not considered "within" it.  
@@ -45,14 +44,15 @@ SELECT ST_Length(
             4326
         ),32614
     )
-)
+) AS meters
 ```
 
-**Result (meters)**
+**Result**
 
-```json
-63540.63973129354
-```
+|      meters     |
+|-----------------|
+|63540.63973129354|
+
 _**Note #1**    
 Unlike PostGIS, there's no `geography` type support.  
 You cannot cast to a geography to calculate the distance based on distance and curvature.  
