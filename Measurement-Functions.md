@@ -18,7 +18,10 @@ FROM (
 **Result**
 
 ```json
-false
+
+|sqft    |sqm               |
+|--------|------------------|
+|928.625 | 86.27243059503235|
 ```
 _**Note #1**    
 For "Spatially within" to be true, both geometries have the same SRID.  
