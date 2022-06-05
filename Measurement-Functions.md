@@ -60,8 +60,7 @@ You cannot cast to a geography to calculate the distance based on distance and c
 Thus, you are required to use `ST_Transform` with your CRS of choice in order to achieve "sensical" results._
 
 _**Note #2**    
-Considering the previous comment, achieving accurate when measuring large distances (across the globe), might prove challenging.  
-Choose your CRS carefully!_
+Considering the previous comment, achieving accurate when measuring large distances (across the globe), might prove challenging. Choose your CRS carefully!_
     
 _**Note #3**    
 For non linear geometries, `0.0` is returned._
