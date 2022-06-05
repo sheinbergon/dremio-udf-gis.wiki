@@ -34,7 +34,7 @@ Using this inside the `WHERE` clause of the query will probably make more sense_
 
 ## ST_Length
 
-**Description:** Returns the 2D Cartesian length of the geometry. The units of length is determined by the spatial reference system of the geometry.  
+**Description:** Returns the 2D Cartesian length of the geometry. The units of length is determined by the geometry's CRS.  
 **Input Argument #1:** Geometry (WKB)  
 **Output:** Double ( The calculated length )  
 
