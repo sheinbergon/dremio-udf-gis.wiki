@@ -24,7 +24,7 @@ FROM (
 _**Note #1**    
 Unlike PostGIS, there's no `geography` type support.  
 You cannot cast to a geography to calculate the area based on spheroid distance and curvature.  
-Thus, you are required to use `ST_Transform` with your CRS of choice in order to achieve "sensical" results._
+Thus, you are required to use [ST_Transform](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Reference-System-Functions#st_transform) with your CRS of choice in order to achieve "sensical" results._
 
 _**Note #2**    
 Considering the previous comment, achieving accurate when measuring large distances (across the globe), might prove challenging. Choose your CRS carefully!_
@@ -58,7 +58,7 @@ SELECT ST_Length(
 _**Note #1**    
 Unlike PostGIS, there's no `geography` type support.  
 You cannot cast to a geography to calculate the length based on spheroid distance and curvature.  
-Thus, you are required to use `ST_Transform` with your CRS of choice in order to achieve "sensical" results._
+Thus, you are required to use [ST_Transform](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Reference-System-Functions#st_transform) with your CRS of choice in order to achieve "sensical" results._
 
 _**Note #2**    
 Considering the previous comment, achieving accurate when measuring large distances (across the globe), might prove challenging. Choose your CRS carefully!_
