@@ -1,7 +1,8 @@
 **Dremio UDF GIS Extensions**
 
 Here you can find the ongoing effort to document this library's supported GIS functionality.  
-In the sidebar (or down below), you can find different functions organized under sections/topics, similar to those found in PostGIS' [reference](https://postgis.net/docs/reference.html) documentation.  
+In the sidebar (or down below), you can find different functions organized under sections/topics,  
+similar to those found in PostGIS' [reference](https://postgis.net/docs/reference.html) documentation.  
 
 - [Bounding Box Functions](https://github.com/sheinbergon/dremio-udf-gis/wiki/Bounding-Box-Functions)  
   - [ST_XMax](https://github.com/sheinbergon/dremio-udf-gis/wiki/Bounding-Box-Functions#st_xmax)  
