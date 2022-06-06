@@ -29,6 +29,6 @@ _**Note #2**
 Supported SRIDs are defined from the LocationTech's PROJ4 [binding](https://github.com/locationtech/proj4j)_
  
 _**Note #3**    
-Be sure input geometries, whether serialized from text (WKT), binary or remote sources (WKB), are loaded with the proper SRID definition.  
-It is required for this function's operation, as the source SRID is used to compute the proper transformation._
+Be sure input geometries, whether serialized from text WKT or WKB, are loaded with the proper SRID definition.  
+That is a prerequisite in order for this function to operate properly, as the source SRID is used to compute the proper transformation_
     
