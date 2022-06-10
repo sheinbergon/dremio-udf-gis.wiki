@@ -112,7 +112,7 @@ true
 
 ## ST_Intersects
 
-**Description:** returns `true` if two geometries shares any portion of space. Otherwise, return false  
+**Description:** returns `true` if two geometries shares any portion of space. Otherwise, returns `false`  
 **Input Argument #1:** Geometry (WKB)  
 **Input Argument #2:** Geometry (WKB)  
 **Output:** Boolean (does Geometry #1 "spatially intersects" Geometry #2)  
