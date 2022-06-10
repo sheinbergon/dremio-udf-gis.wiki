@@ -41,3 +41,27 @@ SELECT ST_Y(
 _**Note**    
 Using other geometry types as input is not supported.  
 Failing to follow this guideline will result in a not-well defined output_
+
+## ST_Envelope
+
+**Description:** Returns the double-precision (float8) minimum bounding box for the supplied geometry, as a geometry  
+**Input Argument #1:** Geometry (WKB)  
+**Output:** Geometry (WKB)  
+
+```sql
+SELECT ST_AsText(
+  ST_Envelope(
+    ST_GeomFromText(
+      'LINESTRING(0 0, 1 3)'
+    )
+  )
+);
+```
+
+**Result**
+
+```geom
+POLYGON ((0 0, 0 3, 1 3, 1 0, 0 0))
+```
+_**Note**    
+The envelope of a `POINT` type is the point itself_
