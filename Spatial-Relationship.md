@@ -120,7 +120,7 @@ true
 ```sql
 SELECT ST_Intersects(
   ST_GeomFromText(
-    'POINT(0 0)')
+    'POINT(0 0)'
   ), 
   ST_GeomFromText(
     'LINESTRING(2 0, 0 2)'
