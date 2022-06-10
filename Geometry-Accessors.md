@@ -64,4 +64,4 @@ SELECT ST_AsText(
 POLYGON ((0 0, 0 3, 1 3, 1 0, 0 0))
 ```
 _**Note**    
-The envelope of a `POINT` type is the point itself_
+The envelope of a `POINT` type returns the `POINT` instance itself_
