@@ -13,6 +13,7 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
 - [Geometry Accessors](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors)  
   - [ST_X](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_x)  
   - [ST_Y](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_y)  
+  - [ST_Envelope](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_envelope)  
 
 - [Geometry Input](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input)  
   - [ST_GeomFromText](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input#st_geomfromtext)  
@@ -37,7 +38,9 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
   - [ST_Equals](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Relationship#st_equals)  
   - [ST_Within](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Relationship#st_within)  
   - [ST_Touches](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Relationship#st_touches)  
-  - [ST_Overlaps](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Relationship#st_overlaps)  
+  - [ST_Overlaps](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Relationship#st_overlaps)
+  - [ST_Intersects](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Relationship#st_intersects)  
+
 
 _**Note**_:  
 
