@@ -112,10 +112,10 @@ true
 
 ## ST_Intersects
 
-**Description:** returns `true` if two geometries shares any portion of space. Otherwise, return false
+**Description:** returns `true` if two geometries shares any portion of space. Otherwise, return false  
 **Input Argument #1:** Geometry (WKB)  
 **Input Argument #2:** Geometry (WKB)  
-**Output:** Boolean ( does Geometry #1 "spatially intersects" Geometry #2 ) 
+**Output:** Boolean (does Geometry #1 "spatially intersects" Geometry #2)  
 
 ```sql
 SELECT ST_Intersects(
