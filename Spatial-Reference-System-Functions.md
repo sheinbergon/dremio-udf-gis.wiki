@@ -14,7 +14,7 @@ SELECT ST_AsText(
     ),
     4326
   )
-) As wgs84_geom;
+) AS wgs84_geom;
 ```
 **Result**
 
