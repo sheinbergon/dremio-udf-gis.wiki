@@ -90,17 +90,17 @@ For Point/Point inputs, the relationship is always FALSE, as points do not have 
 ```sql
 SELECT ST_Overlaps(a,b)
 FROM (
-    SELECT 
-        ST_Buffer(
-            ST_GeomFromText(
-                'POINT(1 0.5)'
-            ), 3
-        ) AS a,
-        ST_Buffer(
-            ST_GeomFromText(
-                'LINESTRING(1 0, 1 1, 3 5)'
-            ),0.5
-        ) AS b
+  SELECT 
+    ST_Buffer(
+      ST_GeomFromText(
+        'POINT(1 0.5)'
+      ), 3
+    ) AS a,
+    ST_Buffer(
+      ST_GeomFromText(
+        'LINESTRING(1 0, 1 1, 3 5)'
+      ),0.5
+    ) AS b
 )
 ```
 
@@ -108,4 +108,28 @@ FROM (
 
 ```json
 true
+```
+
+## ST_Intersects
+
+**Description:** returns `true` if two geometries shares any portion of space. Otherwise, return false
+**Input Argument #1:** Geometry (WKB)  
+**Input Argument #2:** Geometry (WKB)  
+**Output:** Boolean ( does Geometry #1 "spatially intersects" Geometry #2 ) 
+
+```sql
+SELECT ST_Intersects(
+  ST_GeomFromText(
+    'POINT(0 0)')
+  ), 
+  ST_GeomFromText(
+    'LINESTRING(2 0, 0 2)'
+  )
+)
+```
+
+**Result**
+
+```json
+false
 ```
