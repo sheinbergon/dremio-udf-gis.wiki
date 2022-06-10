@@ -31,6 +31,9 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
   - [ST_Area](https://github.com/sheinbergon/dremio-udf-gis/wiki/Measurement-Functions#st_area)  
   - [ST_Length](https://github.com/sheinbergon/dremio-udf-gis/wiki/Measurement-Functions#st_length)  
 
+- [Overlay Functions](https://github.com/sheinbergon/dremio-udf-gis/wiki/Overlay-Functions)  
+  - [ST_Union](https://github.com/sheinbergon/dremio-udf-gis/wiki/Overlay-Functions#st_union)  
+
 - [Spatial Reference System Functions](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Reference-System-Functions)  
   - [ST_Transform](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Reference-System-Functions#st_transform)  
 
