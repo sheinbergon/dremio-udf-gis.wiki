@@ -42,6 +42,28 @@ _**Note**
 Using other geometry types as input is not supported.  
 Failing to follow this guideline will result in a not-well defined output_
 
+
+
+## ST_IsEmpty
+
+**Description:** Returns `true` if this Geometry is an empty geometry, otherwise `false`  
+**Input Argument #1:** Geometry (WKB)  
+**Output:** Whether the input geometry is empty or not (Boolean)  
+
+```sql
+SELECT ST_IsEmpty(
+  ST_GeomFromText(
+    'GEOMETRYCOLLECTION EMPTY'
+  )
+);
+```
+
+**Result**
+
+```json
+true
+```
+
 ## ST_Envelope
 
 **Description:** Returns the double-precision (float8) minimum bounding box for the supplied geometry, as a geometry  
