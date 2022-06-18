@@ -65,3 +65,35 @@ Considering the previous comment, achieving accurate when measuring large distan
     
 _**Note #3**    
 For non linear geometries, `0.0` is returned._
+
+## ST_Perimeter
+
+**Description:** Returns the 2D Cartesian perimeter of the geometry. The units of length is determined by the geometry's CRS.  
+**Input Argument #1:** Geometry (WKB)  
+**Output:** Double ( The calculated perimeter )  
+
+```sql
+SELECT ST_Perimeter(
+    ST_GeomFromText(
+        'POLYGON((743238 2967416,743238 2967450,743265 2967450,743265.625 2967416,743238 2967416))',
+        2249
+        )
+) AS ftUS
+```
+
+**Result**
+
+|  ftUS    |
+|----------|
+|122.630744|
+
+_**Note #1**    
+Unlike PostGIS, there's no `geography` type support.  
+You cannot cast to a geography to calculate the perimeter based on spheroid distance and curvature.  
+Thus, you are required to use [ST_Transform](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Reference-System-Functions#st_transform) with your CRS of choice in order to achieve "sensical" results._
+
+_**Note #2**    
+Considering the previous comment, achieving accurate when measuring large distances (across the globe), might prove challenging. Choose your CRS carefully!_
+    
+_**Note #3**    
+For non areal geometries, `0.0` is returned._
