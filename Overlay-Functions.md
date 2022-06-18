@@ -50,7 +50,7 @@ SELECT ST_AsText(
 LINESTRING (50 150, 50 200)
 ```
 
-## ST_Difference
+## ST_Intersection
 **Description:** Returns a point-set geometry representing the part of geometry #1 that intersects with geometry #2     
 **Input Argument #1:** Geometry (WKB)  
 **Input Argument #2:** Geometry (WKB)    
