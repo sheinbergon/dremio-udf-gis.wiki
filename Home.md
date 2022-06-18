@@ -28,6 +28,7 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
 
 - [Geometry Processing](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Processing)  
   - [ST_Buffer](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Processing#st_buffer)  
+  - [ST_Centroid](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Processing#st_centroid)  
 
 - [Measurement Functions](https://github.com/sheinbergon/dremio-udf-gis/wiki/Measurement-Functions)  
   - [ST_Area](https://github.com/sheinbergon/dremio-udf-gis/wiki/Measurement-Functions#st_area)  
