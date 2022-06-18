@@ -42,7 +42,25 @@ _**Note**
 Using other geometry types as input is not supported.  
 Failing to follow this guideline will result in a not-well defined output_
 
+## ST_IsCollection
 
+**Description:** Returns `true` if this Geometry is a geometry collection, otherwise `false`  
+**Input Argument #1:** Geometry (WKB)  
+**Output:** Whether the input geometry is a geometry collection or not (Boolean)  
+
+```sql
+SELECT ST_IsCollection(
+  ST_GeomFromText(
+    'LINESTRING(0 0, 1 1)'
+  )
+)
+```
+
+**Result**
+
+```json
+false
+```
 
 ## ST_IsEmpty
 
