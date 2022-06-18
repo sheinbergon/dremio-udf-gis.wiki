@@ -54,3 +54,38 @@ For `[MULTI]LINESTRING` input, the centroid is computed using the weighted lengt
 For `[MULTI]POLYGON` input, the centroid is computed in terms of area.  
 For an empty geometry, an empty `GEOMETRYCOLLECTION` is returned.  
 For `NULL`, `NULL` is returned._  
+
+
+
+## ST_ConvexHull
+
+**Description:** Computes the convex hull of a geometry  
+**Input Argument #1:** Geometry (WKB)  
+**Output:** The smallest convex geometry that encloses all geometries in the input (WKB)     
+
+```sql
+SELECT ST_AsText(
+  ST_ConvexHull(
+    ST_Collect(
+      ST_GeomFromText(
+        'MULTILINESTRING((100 190,10 8),(150 10, 20 30))'
+      ),
+      ST_GeomFromText(
+        'MULTIPOINT(50 5, 150 30, 50 10, 10 10)'
+      )
+    )
+  ) 
+);
+```
+
+**Result**
+```geom
+POLYGON((50 5,10 8,10 10,100 190,150 30,150 10,50 5))
+```
+_**Note #1**    
+This is not an aggregate function. To compute the convex hull of a set of geometries, use `ST_Collect`  
+to aggregate them into a geometry collection (e.g. `ST_ConvexHull(ST_Collect(geom_column)`)_
+
+_**Note #2**    
+Though the sample demonstrates ST_Collect 2 arguments variant, the probable use-case would be using ST_Collect aggregating variant_
+
