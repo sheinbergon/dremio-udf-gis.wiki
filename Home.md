@@ -34,7 +34,8 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
 
 - [Overlay Functions](https://github.com/sheinbergon/dremio-udf-gis/wiki/Overlay-Functions)  
   - [ST_Union](https://github.com/sheinbergon/dremio-udf-gis/wiki/Overlay-Functions#st_union) 
-  - [ST_Difference](https://github.com/sheinbergon/dremio-udf-gis/wiki/Overlay-Functions#st_difference)   
+  - [ST_Difference](https://github.com/sheinbergon/dremio-udf-gis/wiki/Overlay-Functions#st_difference)
+  - [ST_Intersection](https://github.com/sheinbergon/dremio-udf-gis/wiki/Overlay-Functions#st_intersection)      
 
 - [Spatial Reference System Functions](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Reference-System-Functions)  
   - [ST_Transform](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Reference-System-Functions#st_transform)  
