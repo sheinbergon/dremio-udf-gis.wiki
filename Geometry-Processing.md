@@ -7,11 +7,11 @@
 
 ```sql
 SELECT ST_AsText(
-    ST_Buffer(
-        ST_GeomFromText(
-            'POINT(100 90)'
-        ),1
-    )
+  ST_Buffer(
+    ST_GeomFromText(
+      'POINT(100 90)'
+    ),1
+  )
 )
 ```
 
