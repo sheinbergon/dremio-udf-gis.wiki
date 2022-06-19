@@ -2,7 +2,7 @@
 
 **Description:** Returns a new geometry with its coordinates transformed to a different spatial reference system   
 **Input Argument #1:** Geometry (WKB)  
-**Input Argument #2:** Int (Target CRS SRID)  
+**Input Argument #2:** Target CRS SRID (Integer)
 **Output:** Geomery (WKB)  
 
 ```sql
