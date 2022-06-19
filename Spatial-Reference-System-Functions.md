@@ -26,7 +26,7 @@ _**Note #1**
 PostGIS overloaded variants supporting direct `PROJ 4` string injection are not **(yet)** implemented_  
 
 _**Note #2**    
-Supported SRIDs are defined from the LocationTech's PROJ4 [binding](https://github.com/locationtech/proj4j)_
+Supported SRIDs are defined in LocationTech's PROJ4 [binding](https://github.com/locationtech/proj4j)_
  
 _**Note #3**    
 Be sure input geometries, whether serialized from text WKT or WKB, are loaded with the proper SRID definition.  
