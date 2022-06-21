@@ -19,6 +19,7 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
 
 - [Geometry Contructors](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Contructors)
   - [ST_Point](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Contructors#st_point)
+  - [ST_Collect](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Contructors#st_collect)
 
 - [Geometry Input](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input)  
   - [ST_GeomFromText](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input#st_geomfromtext)  
