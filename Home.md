@@ -17,6 +17,9 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
   - [ST_IsEmpty](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_isempty)  
   - [ST_Envelope](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_envelope)  
 
+- [Geometry Contructors](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Contructors)
+  - [ST_Point](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Contructors#st_point)
+
 - [Geometry Input](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input)  
   - [ST_GeomFromText](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input#st_geomfromtext)  
   - [ST_GeomFromWKB](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input#st_geomfromwkb)  
