@@ -23,7 +23,7 @@ POINT(-71.104, 42.315)
 
 ## ST_Collect
 
-### Dual parameters input variant
+### Dual parameters variant
 
 **Description:** Collects the two input geometries into a geometry collection.  
 **Input Argument #1:** Geometry (WKB)  
