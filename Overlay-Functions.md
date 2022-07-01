@@ -1,5 +1,5 @@
 ## ST_Union
-### Dual argument variant
+### Dual parameter variant
 **Description:** Unions the input geometries, merging geometry to produce a result geometry with no overlaps    
 **Input Argument #1:** Geometry (WKB)  
 **Input Argument #2:** Geometry (WKB)    
@@ -74,3 +74,5 @@ SELECT ST_AsText(
 ```geom
 POLYGON ((4 3, 4 2, 3 2, 3 3, 4 3))
 ```
+
+### Aggregating variant
