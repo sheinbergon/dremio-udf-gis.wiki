@@ -1,5 +1,5 @@
 ## ST_Transform
-### Target SRID variant
+### To SRID variant
 
 **Description:** Returns a new geometry with its coordinates transformed to a different spatial reference system   
 **Input Argument #1:** Geometry (WKB)  
@@ -33,5 +33,5 @@ _**Note #3**
 Be sure input geometries, whether serialized from text WKT or WKB, are loaded with the proper SRID definition.  
 That is a prerequisite in order for this function to operate properly, as the source SRID is used to compute the proper transformation_
 
-### Target PROJ4 parameter string variant
-### From PROJ4 parameter string to target SRID variant        
+### To PROJ4 string variant
+### From PROJ4 string to SRID variant        
