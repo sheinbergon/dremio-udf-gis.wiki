@@ -97,3 +97,6 @@ Considering the previous comment, achieving accurate when measuring large distan
     
 _**Note #3**    
 For non areal geometries, `0.0` is returned._
+
+## ST_Angle
+## ST_Azimuth
