@@ -45,7 +45,7 @@ SELECT ST_AsText(
 MULTIPOINT ((1 2), (-2 3))
 ```
 
-### Aggrigating variant
+### Aggregating variant
 
 **Description:** Aggregates and collects the input geometry column value into a geometry collection    
 **Input Argument #1:** Geometry field/column (WKB)  
