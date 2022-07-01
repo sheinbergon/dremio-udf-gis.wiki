@@ -1,4 +1,5 @@
 ## ST_Union
+### Dual argument variant
 **Description:** Unions the input geometries, merging geometry to produce a result geometry with no overlaps    
 **Input Argument #1:** Geometry (WKB)  
 **Input Argument #2:** Geometry (WKB)    
