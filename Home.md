@@ -39,6 +39,8 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
   - [ST_Area](https://github.com/sheinbergon/dremio-udf-gis/wiki/Measurement-Functions#st_area)  
   - [ST_Length](https://github.com/sheinbergon/dremio-udf-gis/wiki/Measurement-Functions#st_length)  
   - [ST_Perimeter](https://github.com/sheinbergon/dremio-udf-gis/wiki/Measurement-Functions#st_perimeter)  
+  - [ST_Angle](https://github.com/sheinbergon/dremio-udf-gis/wiki/Measurement-Functions#st_angle)  
+  - [ST_Azimuth](https://github.com/sheinbergon/dremio-udf-gis/wiki/Measurement-Functions#st_azimuth)  
 
 - [Overlay Functions](https://github.com/sheinbergon/dremio-udf-gis/wiki/Overlay-Functions)  
   - [ST_Union](https://github.com/sheinbergon/dremio-udf-gis/wiki/Overlay-Functions#st_union) 
