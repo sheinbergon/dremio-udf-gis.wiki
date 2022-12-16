@@ -2,7 +2,7 @@
 
 **Description:** Returns the 2D Cartesian (planar) area of a polygonal geometry. The units of length is determined by the geometry's CRS.   
 **Input Argument #1:** Geometry (WKB)  
-**Output:** Double ( The calculated area )  
+**Output:** Double (The calculated area)  
 
 ```sql
 SELECT
@@ -36,7 +36,7 @@ For non polygonal geometries, `0.0` is returned._
 
 **Description:** Returns the 2D Cartesian length of the geometry. The units of length is determined by the geometry's CRS.  
 **Input Argument #1:** Geometry (WKB)  
-**Output:** Double ( The calculated length )  
+**Output:** Double (The calculated length)  
 
 ```sql
 SELECT ST_Length(
@@ -70,7 +70,7 @@ For non linear geometries, `0.0` is returned._
 
 **Description:** Returns the 2D Cartesian perimeter of the geometry. The units of length is determined by the geometry's CRS.  
 **Input Argument #1:** Geometry (WKB)  
-**Output:** Double ( The calculated perimeter )  
+**Output:** Double (The calculated perimeter)  
 
 ```sql
 SELECT ST_Perimeter(
@@ -99,4 +99,68 @@ _**Note #3**
 For non areal geometries, `0.0` is returned._
 
 ## ST_Angle
+### 3 Points Variant: 
+**Description:** Computes the angle enclosed by the points P1-P2-P3. 
+**Input Argument #1:** Point (WKB)  
+**Input Argument #2:** Point (WKB)  
+**Input Argument #3:** Point (WKB)
+**Output:** Double (The calculated angle, in radians)  
+
+```sql
+SELECT DEGREES( 
+  ST_Angle(
+    ST_GeomFromText('POINT(0 0)'),
+    ST_GeomFromText('POINT(10 10)'), 
+    ST_GeomFromText('POINT(20 0)')
+   )
+);
+```
+**Result**
+```json
+270.0
+```
+
+### 4 Points Variant: 
+**Description:** Computes the angle enclosed by the points P1-P2 and P3-P4. 
+**Input Argument #1:** Point (WKB)  
+**Input Argument #2:** Point (WKB)  
+**Input Argument #3:** Point (WKB)
+**Input Argument #4:** Point (WKB)
+**Output:** Double (The calculated angle, in radians)  
+
+```sql
+SELECT DEGREES( 
+  ST_Angle(
+    ST_GeomFromText('POINT(10 10)'),
+    ST_GeomFromText('POINT(0 0)'),
+    ST_GeomFromText('POINT(90 90)'),  
+    ST_GeomFromText('POINT(100 80)')
+   )
+);
+```
+**Result**
+```json
+270.0
+```
+
+### 2 Lines Variant: 
+**Description:** Computes the angle enclosed by the points L1 and L2. 
+**Input Argument #1:** LineString (WKB)  
+**Input Argument #2:** LineString (WKB)  
+**Output:** Double (The calculated angle, in radians)  
+
+```sql
+SELECT DEGREES( 
+  ST_Angle(
+    ST_GeomFromText('LINESTRING(0 0, 0.3 0.7, 1 1)'),
+    ST_GeomFromText('LINESTRING(0 0, 0.2 0.5, 1 0)')
+   )
+);
+
+```
+**Result**
+```json
+45.0
+```
+
 ## ST_Azimuth
