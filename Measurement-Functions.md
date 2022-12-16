@@ -98,7 +98,7 @@ _**Note #3**
 For non areal geometries, `0.0` is returned._
 
 ## ST_Angle
-### 2 Lines Variant: 
+### 2 Lines variant: 
 **Description:** Computes the angle enclosed by the points L1 and L2. 
 **Input Argument #1:** LineString (WKB)  
 **Input Argument #2:** LineString (WKB)  
@@ -118,7 +118,7 @@ SELECT DEGREES(
 45.0
 ```
 
-### 3 Points Variant: 
+### 3 Points variant: 
 **Description:** Computes the angle enclosed by the points P1-P2-P3. 
 **Input Argument #1:** Point (WKB)  
 **Input Argument #2:** Point (WKB)  
@@ -139,7 +139,7 @@ SELECT DEGREES(
 270.0
 ```
 
-### 4 Points Variant: 
+### 4 Points variant: 
 **Description:** Computes the angle enclosed by the points P1-P2 and P3-P4. 
 **Input Argument #1:** Point (WKB)  
 **Input Argument #2:** Point (WKB)  
