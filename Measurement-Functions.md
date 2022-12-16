@@ -1,5 +1,4 @@
 ## ST_Area
-
 **Description:** Returns the 2D Cartesian (planar) area of a polygonal geometry. The units of length is determined by the geometry's CRS.   
 **Input Argument #1:** Geometry (WKB)  
 **Output:** Double (The calculated area)  
@@ -164,3 +163,30 @@ SELECT DEGREES(
 ```
 
 ## ST_Azimuth
+
+**Description:** Returns the azimuth in radians of the target point from the origin point, or NULL if the two points are coincident   
+**Input Argument #1:** Geometry (WKB)
+**Input Argument #1:** Geometry (WKB)    
+**Output:** Double (The calculated azimuth, in radians)  
+
+```sql
+SELECT 
+  DEGREES(
+    ST_Azimuth( 
+      ST_Point(25, 45,4326), 
+      ST_Point(75, 100,4326)
+    )
+  ) AS deg_a_to_a,
+  DEGREES(
+    ST_Azimuth(
+      ST_Point(75, 100,4326), 
+      ST_Point(25, 45,4326)
+    )
+  ) AS deb_b_to_a
+```
+
+**Result**
+
+      deg_a_to_b   |     deg_b_to_a
+-------------------+------------------
+ 42.27368900609373 | 222.27368900609375
