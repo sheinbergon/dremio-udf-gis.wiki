@@ -82,6 +82,35 @@ SELECT ST_IsEmpty(
 true
 ```
 
+## ST_IsClosed
+
+**Description:** Returns `true` if the LINESTRING's start and end points are coincident, otherwise `false`  
+**Input Argument #1:** LineString (WKB)  
+**Output:** Whether the input geometry is closed or not (Boolean)  
+
+```sql
+SELECT ST_IsClosed(
+  ST_GeomFromText(
+    'LINESTRING(0 0, 0 1, 1 1, 0 0)'
+  )
+);
+```
+
+**Result**
+
+```json
+true
+```
+
+_**Note #1**    
+Returns `NULL` on null input_
+
+_**Note #2**    
+Returns `true` for `POINT` input_
+
+_**Note #3**    
+Much like PostGis, this function cannot be used to check invalid `POLYGON`/`LINEARRING` instances, as they will not compile to valid geometries to begin with_
+
 ## ST_Envelope
 
 **Description:** Returns the double-precision (float8) minimum bounding box for the supplied geometry, as a geometry  
