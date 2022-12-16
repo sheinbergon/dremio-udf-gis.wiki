@@ -28,7 +28,8 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
   - [FROM_HEX](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input#from_hex)  
 
 - [Geometry Output](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Output)  
-  - [ST_AsText](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Output#st_astext)  
+  - [ST_AsText](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Output#st_astext) 
+  - [ST_AsEWKT](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Output#st_asewkt)   
   - [ST_AsGeoJson](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Output#st_asgeojson)  
 
 - [Geometry Processing](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Processing)  
