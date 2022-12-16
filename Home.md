@@ -22,7 +22,8 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
   - [ST_Collect](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Contructors#st_collect)
 
 - [Geometry Input](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input)  
-  - [ST_GeomFromText](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input#st_geomfromtext)  
+  - [ST_GeomFromText](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input#st_geomfromtext) 
+  - [ST_GeomFromEWKT](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input#st_geomfromewkt)   
   - [ST_GeomFromWKB](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input#st_geomfromwkb)  
   - [FROM_HEX](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Input#from_hex)  
 
