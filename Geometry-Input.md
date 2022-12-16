@@ -20,6 +20,27 @@ _**Note**
 The actual result is a binary bytestring that may contain non printable characters.  
 Dremio Base64 encodes the data in order to properly display it in the UI._
 
+## ST_GeomFromEWKT
+
+**Description:** Deserialize EWKT to geometry format  
+**Input Argument #1:** Text (EWKT)  
+**Output:** Geometry (WKB) with SRID set  
+
+```sql
+SELECT ST_GeomFromEWKT(
+  'SRID=4326;LINESTRING (100.0 92.5, 100.0 8.2, 26.0 8.2)'
+)
+```
+
+**Result**
+
+```
+ACAAAAIAABDmAAAAA0BZAAAAAAAAQFcgAAAAAABAWQAAAAAAAEAgZmZmZmZmQDoAAAAAAABAIGZmZmZmZg==
+```
+_**Note**  
+The actual result is a binary bytestring that may contain non printable characters.  
+Dremio Base64 encodes the data in order to properly display it in the UI._
+
 ## ST_GeomFromWKB
 
 **Description:** Deserialize WKB to geometry format  
