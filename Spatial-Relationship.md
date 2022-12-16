@@ -152,3 +152,24 @@ SELECT ST_Crosses(
 ```json
 true
 ```
+
+## ST_DWithin
+
+**Description:** returns `true` if the two input geometrs are within the specified distance, otherwise `false` 
+**Input Argument #1:** Geometry (WKB)  
+**Input Argument #2:** Geometry (WKB)
+**Input Argument #3:** The Disatnce, specified in the input Geometries' SRID (Float)    
+**Output:** Boolean (Within distance indication)
+
+```sql
+SELECT ST_DWithin(
+  ST_GeomFromText('POLYGON((0 0, 10 0, 10 5, 0 5, 0 0))'),
+  ST_GeomFromText('POLYGON((12 0, 14 0, 14 6, 12 6, 12 0))'),
+  1.0
+)
+```
+**Result**
+
+```json
+false
+```
