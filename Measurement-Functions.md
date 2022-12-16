@@ -99,6 +99,26 @@ _**Note #3**
 For non areal geometries, `0.0` is returned._
 
 ## ST_Angle
+### 2 Lines Variant: 
+**Description:** Computes the angle enclosed by the points L1 and L2. 
+**Input Argument #1:** LineString (WKB)  
+**Input Argument #2:** LineString (WKB)  
+**Output:** Double (The calculated angle, in radians)  
+
+```sql
+SELECT DEGREES( 
+  ST_Angle(
+    ST_GeomFromText('LINESTRING(0 0, 0.3 0.7, 1 1)'),
+    ST_GeomFromText('LINESTRING(0 0, 0.2 0.5, 1 0)')
+   )
+);
+
+```
+**Result**
+```json
+45.0
+```
+
 ### 3 Points Variant: 
 **Description:** Computes the angle enclosed by the points P1-P2-P3. 
 **Input Argument #1:** Point (WKB)  
@@ -141,26 +161,6 @@ SELECT DEGREES(
 **Result**
 ```json
 270.0
-```
-
-### 2 Lines Variant: 
-**Description:** Computes the angle enclosed by the points L1 and L2. 
-**Input Argument #1:** LineString (WKB)  
-**Input Argument #2:** LineString (WKB)  
-**Output:** Double (The calculated angle, in radians)  
-
-```sql
-SELECT DEGREES( 
-  ST_Angle(
-    ST_GeomFromText('LINESTRING(0 0, 0.3 0.7, 1 1)'),
-    ST_GeomFromText('LINESTRING(0 0, 0.2 0.5, 1 0)')
-   )
-);
-
-```
-**Result**
-```json
-45.0
 ```
 
 ## ST_Azimuth
