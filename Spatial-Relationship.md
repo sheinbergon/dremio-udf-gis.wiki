@@ -133,3 +133,22 @@ SELECT ST_Intersects(
 ```json
 false
 ```
+
+## ST_Crosses
+
+**Description:** returns `true` if the two input geometries' intersection "spatially cross", otherwise `false` 
+**Input Argument #1:** Geometry (WKB)  
+**Input Argument #2:** Geometry (WKB)  
+**Output:** Boolean (Geometric crossing)
+
+```sql
+SELECT ST_Crosses(
+  ST_GeomFromText('MULTIPOINT((1 3), (4 1), (4 3))'),
+  ST_GeomFromText('LINESTRING(1 1, 5 2, 2 5)')
+)
+```
+**Result**
+
+```json
+true
+```
