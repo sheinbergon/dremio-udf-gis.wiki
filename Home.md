@@ -13,6 +13,7 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
 - [Geometry Accessors](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors)  
   - [ST_X](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_x)  
   - [ST_Y](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_y)  
+  - [ST_IsClosed](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_isclosed)  
   - [ST_IsCollection](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_iscollection)  
   - [ST_IsEmpty](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_isempty)  
   - [ST_Envelope](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_envelope)  
