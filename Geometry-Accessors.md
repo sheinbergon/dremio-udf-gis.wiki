@@ -134,3 +134,37 @@ POLYGON ((0 0, 0 3, 1 3, 1 0, 0 0))
 ```
 _**Note**    
 The envelope of a `POINT` type returns the `POINT` instance itself_
+
+## ST_GeometryN
+
+**Description:** Return the 1-based Nth element geometry of an input geometry collection
+**Input Argument #1:** Geometry collection (WKB)  
+**Input Argument #2:** 1-based geometry index (Integer)  
+**Output:** Geometry (WKB)  
+
+```sql
+SELECT 
+  ST_AsText(ST_GeometryN(ST_Collect(geom),1))
+FROM(
+  SELECT ST_GeomFromText(
+    FLATTEN(
+      CONVERT_FROM(
+        '[
+          "POINT (30 10)",
+          "LINESTRING (30 10, 10 30, 40 40)",
+          "POLYGON ((30 10, 40 40, 20 40, 10 20, 30 10))"
+         ]',
+        'json'
+      )
+    )
+  ) AS geom
+)
+```
+
+**Result**
+
+```geom
+POINT (30 10)
+```
+_**Note**    
+Specifying an out-of-bounds index will return `NULL`_
