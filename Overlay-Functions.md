@@ -23,9 +23,7 @@ SELECT ST_AsText(
 MULTIPOINT ((-2 3), (1 2))
 ```
 
-_**Note**    
-PostGIS like `ST_Union` aggregating variant is not yet supported_  
-
+### Aggregating variant
 
 ## ST_Difference
 **Description:** Returns a geometry representing the part of geometry #1 that does not intersect with geometry #2     
@@ -74,5 +72,3 @@ SELECT ST_AsText(
 ```geom
 POLYGON ((4 3, 4 2, 3 2, 3 3, 4 3))
 ```
-
-### Aggregating variant
