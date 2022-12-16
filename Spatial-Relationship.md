@@ -173,3 +173,22 @@ SELECT ST_DWithin(
 ```json
 false
 ```
+
+## ST_Disjoint
+
+**Description:** returns `true` if the two input geometrs are completely non-intersecting, otherwise `false` 
+**Input Argument #1:** Geometry (WKB)  
+**Input Argument #2:** Geometry (WKB)
+**Output:** Boolean (Geometric Disjoint)
+
+```sql
+SELECT ST_Disjoint(
+  ST_GeomFromText('POLYGON((1 1, 4 1, 4 5, 1 5, 1 1))'),
+  ST_GeomFromText('POLYGON((6 3, 7 3, 7 6, 6 6, 6 3))')
+)
+```
+**Result**
+
+```json
+true
+```
