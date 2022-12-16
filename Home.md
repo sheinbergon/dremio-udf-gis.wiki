@@ -60,6 +60,7 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
   - [ST_Intersects](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Relationship#st_intersects)  
   - [ST_Crosses](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Relationship#st_crosses)  
   - [ST_DWithin](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Relationship#st_dwithin)  
+  - [ST_Disjoint](https://github.com/sheinbergon/dremio-udf-gis/wiki/Spatial-Relationship#st_disjoint)  
 
 
 _**Note**_:  
