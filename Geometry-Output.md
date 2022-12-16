@@ -17,6 +17,25 @@ SELECT ST_AsText(
 ```geom
 POINT (121.0 22.5)
 ```
+## ST_AsEWKT
+
+**Description:** Serialize geometry data to EWKT format  
+**Input Argument #1:** Geometry (WKB)  
+**Output:** Text (EWKT)  
+
+```sql
+SELECT ST_AsEWKT(
+  ST_GeomFromText(
+    'POINT (121.0 22.5)',3857
+  )
+)
+```
+
+**Result**
+
+```geom
+SRID=3857;POINT (121.0 22.5)
+```
 
 ## ST_AsGeoJson
 
