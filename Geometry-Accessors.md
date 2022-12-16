@@ -137,7 +137,7 @@ The envelope of a `POINT` type returns the `POINT` instance itself_
 
 ## ST_GeometryN
 
-**Description:** Return the 1-based Nth element geometry of an input geometry collection
+**Description:** Return the 1-based Nth element geometry of an input geometry collection  
 **Input Argument #1:** Geometry collection (WKB)  
 **Input Argument #2:** 1-based geometry index (Integer)  
 **Output:** Geometry (WKB)  
