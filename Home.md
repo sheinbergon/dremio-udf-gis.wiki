@@ -21,6 +21,11 @@ similar to those found in PostGIS' [reference](https://postgis.net/docs/referenc
   - [ST_GeometryN](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_geometryn) 
   - [ST_NumGeometries](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Accessors#st_numgeometries)   
 
+- [Geometry Validation](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Validation)  
+  - [ST_IsValid](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Validation#st_isvalid)  
+  - [ST_IsValidReason](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Validation#st_isvalidreason)  
+  - [ST_MakeValid](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Validation#st_makevalid)  
+
 - [Geometry Contructors](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Contructors)
   - [ST_Point](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Contructors#st_point)
   - [ST_Collect](https://github.com/sheinbergon/dremio-udf-gis/wiki/Geometry-Contructors#st_collect)
